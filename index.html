@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast Analytics | Weather Dashboard</title>
+    <!-- Modern Google Font: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-decorations">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <div class="main-content">
+        <header class="header">
+            <h1>🌤️ SkyCast Analytics</h1>
+            <p>Interactive 7-Day Meteorological Forecast</p>
+        </header>
+
+        <main class="dashboard-container">
+            <section class="card glass-effect hover-lift">
+                <div class="card-header">
+                    <h2>🌡️ Temperature Trend (°C)</h2>
+                    <span class="badge">Next 7 Days</span>
+                </div>
+                <div class="chart-container">
+                    <canvas id="tempChart"></canvas>
+                </div>
+            </section>
+
+            <section class="card glass-effect hover-lift">
+                <div class="card-header">
+                    <h2>🌧️ Precipitation Probability (%)</h2>
+                    <span class="badge">Next 7 Days</span>
+                </div>
+                <div class="chart-container">
+                    <canvas id="precipChart"></canvas>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
